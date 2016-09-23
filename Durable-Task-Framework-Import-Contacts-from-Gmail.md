@@ -11,7 +11,7 @@ The framework itself is very light weight and only requires an Azure Service Bus
 # 2	Scopeof the project
 Making use of different social platforms in the implementation of the Durable Task Framework. Here we automate the posts on social platforms, sending SMS and Emailing on the console. In the Durable Task Framework project, it is mainly used to import contacts of a Gmail User.
 # 3	Description
-           The Service Bus Durable Task Framework allows users to write C# code and encapsulate it within ‘durable’ .Net Tasks. These durable tasks can then be composed with other durable tasks to build complex task orchestrations. 
+ The Service Bus Durable Task Framework allows users to write C# code and encapsulate it within ‘durable’ .Net Tasks. These durable tasks can then be composed with other durable tasks to build complex task orchestrations. 
 3.1	Core Concepts
 There are a few fundamental concepts in the framework.
 3.1.1	Task Hub
