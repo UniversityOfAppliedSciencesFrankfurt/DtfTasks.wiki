@@ -75,42 +75,42 @@ The TaskHubWorker has APIs that can be used to perform CRUD operations on the Ta
 
 
 # 5 Scenarios
-5.1 Post on Dropbox	
-5.4.1 Success Scenario
-5.4.1.1 User Case1
+## 5.1 Post on Dropbox	
+### 5.4.1 Success Scenario
+### 5.4.1.1 User Case1
 User Case 1	Successful authentication
 Description	If the User enters the correct user name and password for Dropbox, then the user will be successfully authenticated.
- 
+ ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-2.png)
 
 After this requires authorization 
- 
+ ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-3.png)
 
 After authorization allow the login files will be uploaded.
 
-5.4.1.2 User Case2
+### 5.4.1.2 User Case2
 User Case 2	Successfully uploaded files in the Dropbox.
 Description	After the successful authorization of the user, the given input is successfully handaled. 
-
+https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-4.png
 
  
 
 
 
-5.4.1.3 User Case3
+### 5.4.1.3 User Case3
 User Case 3	Successful reading of Dropbox
 Description	After the successful authentication of the user, the uploaded files show on the recent files.
-
+https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-5.png
 
  
 
 
 
 
-5.4.2 Failure Scenario
-5.4.2.1 User Case1
+## 5.4.2 Failure Scenario
+### 5.4.2.1 User Case1
 User Case 1	Authentication Failure
 Description	If the User enters the incorrect user name and password for Dropbox, then the user authentication and authorization will fail.
-
+https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-6.png
  
 
 
