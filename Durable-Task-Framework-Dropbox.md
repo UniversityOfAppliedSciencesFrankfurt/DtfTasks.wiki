@@ -110,8 +110,7 @@ Description	After the successful authentication of the user, the uploaded files 
 ### 5.4.2.1 User Case1
 User Case 1	Authentication Failure
 Description	If the User enters the incorrect user name and password for Dropbox, then the user authentication and authorization will fail.
-![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbox-6.png)
- 
+ ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/25c0cdb7e9697507443acbf16e93caf96795612b/DtfDropbox/DTFTask/Dropbbox-6.png)
 
 
 # 6 Conclusions:
