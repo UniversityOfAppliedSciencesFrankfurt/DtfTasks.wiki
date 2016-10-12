@@ -28,7 +28,7 @@ The Task Hub Client provides:
 •	APIs for querying the state of Task Orchestration instances from an Azure Table
 Both the Task Hub Worker and Task Hub Client are configured with connection strings connection strings for Service Bus and optionally with connection strings for a storage account. 
 Service Bus is used for storing the control flow state of the execution and message passing between the task orchestration instances and task activities. However Service Bus is not meant to be a database so when a code orchestration is completed, the state is removed from Service Bus. If an Azure Table storage account was configured then this state would be available for querying for as long as it is kept there by the user. 
-
+![](https://github.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/commit/569e9f0299ccc1a13cede98e58191ae70bf25e1a)
 
  
 For Durable Task Implementation we have
