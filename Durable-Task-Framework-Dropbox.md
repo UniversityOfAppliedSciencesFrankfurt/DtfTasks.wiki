@@ -31,10 +31,12 @@ Service Bus is used for storing the control flow state of the execution and mess
 ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/569e9f0299ccc1a13cede98e58191ae70bf25e1a/DtfDropbox/DTFTask/Dropbox-1.png)
 
  
-For Durable Task Implementation we have
-Task Orchestration: TaskOrchestration.cs
-Task Activities: AuthenticationTask.cs , UploadTask.cs
-User Applications: Dropbox
+### For Durable Task Implementation we have
+### Task Orchestration:
+ TaskOrchestration.cs
+### Task Activities: 
+AuthenticationTask.cs , UploadTask.cs
+## User Applications: Dropbox
 The framework provides Task Orchestration and Task Activity base classes which users can derive from to specify their orchestrations and activities. They can then use the TaskHub APIs to load these orchestrations and activities into the process and then start the worker which starts processing requests for creating new orchestration instances. 
 The TaskHubClient APIs are used to create new orchestration instances, query for existing instances and then terminate those instances if required.
 # 3.	Module Design
