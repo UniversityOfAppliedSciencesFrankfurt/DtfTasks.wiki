@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/569e9f0299ccc1a13cede98e58191ae70bf25e1a/DtfDropbox/DTFTask/Dropbox-1.png)# 1.	Overview 
+# 1.	Overview 
 The Durable Task Framework is an open source project originally started by Microsoft. It enables you to write orchestrations in pure C# using the .Net framework. By using of this framework, you can implement many kinds of integration projects without of need to use any Enterprise Service Bus product.
 Here are the key features of the durable task framework: 
 •	Definition of code orchestrations in simple C# code
