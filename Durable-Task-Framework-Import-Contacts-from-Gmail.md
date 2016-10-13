@@ -63,8 +63,10 @@ The TaskHubWorker has APIs that can be used to perform CRUD operations on the Ta
 ## 5.1   Creating Credentials:
 
 
-Scenario	Credentials
-Description	Creating credentials to access enabled APIs. Using Oauth 2.0 Client ID to generate access token which contains unique identifier. 
+Scenario:
+	Credentials
+Description:
+Creating credentials to access enabled APIs. Using Oauth 2.0 Client ID to generate access token which contains unique identifier. 
 
  
 
