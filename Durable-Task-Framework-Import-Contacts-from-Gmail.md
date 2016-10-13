@@ -65,9 +65,10 @@ The TaskHubWorker has APIs that can be used to perform CRUD operations on the Ta
 
 Scenario: 
 Credentials
+
 Description:
 Creating credentials to access enabled APIs. Using Oauth 2.0 Client ID to generate access token which contains unique identifier. 
-
+![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/bc89ed3781593557c3e4c0e181b5376efe0c3416/ImportGmailContactsWithDtf/Google/Docu-pics/ImportGmailContacts-2.png)
  
 
 
@@ -75,11 +76,15 @@ Creating credentials to access enabled APIs. Using Oauth 2.0 Client ID to genera
 Collection of Identifiers in Json format: 
 {"client_id":"389629385836l7v9ufcd8rtm23tdn4q9qflioem9sd0k.apps.googleusercontent.com","project_id":"s agungmail1245","auth_uri":"https://accounts.google.com/o/oauth2/auth","token_uri":"https://accounts.googl e.com/o/oauth2/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs","client_ secret":"2OVuaboxpvKCySJ92J5giijg","redirect_uris":["urn:ietf:wg:oauth:2.0:oob","http://localhost"]}
 ## 5.2 Authentication Scenario:
-Scenario	Authentication
-Description	With the valid Client ID and Secret, the following screen would pop up asking for allowance. By Clicking “Allow”, we grant access to this app into our account. 
+Scenario: 
+  Authentication
 
+Description:
+  With the valid Client ID and Secret, the following screen would pop up asking for allowance. By Clicking “Allow”, we grant access to this app into our account. 
+![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/bc89ed3781593557c3e4c0e181b5376efe0c3416/ImportGmailContactsWithDtf/Google/Docu-pics/ImportGmailContacts-3.png)
  
 ## 5.3 Console Screen:
- 
+ ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/bc89ed3781593557c3e4c0e181b5376efe0c3416/ImportGmailContactsWithDtf/Google/Docu-pics/ImportGmailContacts-4.png)
+
 # 6    Conclusion:
 Making use of different social platforms in the implementation of the Durable Task Framework. Here we succeeded in automating the contacts fetching of Gmail account on the console. In the Durable Task Framework Integrated project, it is mainly used to import contacts from Gmail.
