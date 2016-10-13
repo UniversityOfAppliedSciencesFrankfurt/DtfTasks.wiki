@@ -14,16 +14,16 @@ Google Drive is a file storage and synchronization service. It allows users to s
 The Service Bus Durable Task Framework allows users to write C# code and encapsulate it within ‘durable’ .Net Tasks. These durable tasks can then be composed with other durable tasks to build complex task orchestrations.
 ## 3.1	Core Concepts
 There are a few fundamental concepts in the framework.
-## 3.1.1	Task Hub
+### 3.1.1	Task Hub
 The Task Hub is a logical container for Service Bus entities within a namespace. These entities are used by the Task Hub Worker to pass messages reliably between the code orchestrations and the activities that they are orchestrating. 
 
-## 3.1.2	Task Activities
+### 3.1.2	Task Activities
 Task Activities are pieces of code that perform specific steps of the orchestration. A Task Activity can be ‘scheduled’ from within some Task Orchestration code. This scheduling yields a plain vanilla .Net Task which can be (asynchronously) awaited on and composed with other similar Tasks to build complex orchestrations.
-## 3.1.3	Task Orchestrations
+### 3.1.3	Task Orchestrations
 Task Orchestrations schedule Task Activities and build code orchestrations around the Tasks that represent the activities. 
-## 3.1.4	Task Hub Worker 
+### 3.1.4	Task Hub Worker 
 The worker is the host for Task Orchestrations and Activities. It also contains APIs to perform CRUD operations on the Task Hub itself.
-## 3.1.5	Task Hub Client
+### 3.1.5	Task Hub Client
 The Task Hub Client provides:
 •	APIs for creating and managing Task Orchestration instances
 •	APIs for querying the state of Task Orchestration instances from an Azure Table
