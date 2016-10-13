@@ -35,8 +35,9 @@ Service Bus is used for storing the control flow state of the execution and mess
 
 
 
-** For Durable Task Implementation we have**
-
+** 
+For Durable Task Implementation we have
+**
  **Task Orchestration: TaskOrchestration.cs**
 
  **Task Activities: GetAccesTokenTask.cs, AuthenticationTask, ContactsImportTask**
