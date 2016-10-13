@@ -74,7 +74,7 @@ Creating credentials to access enabled APIs. Using Oauth 2.0 Client ID to genera
 
 
 Collection of Identifiers in Json format: 
-```c#
+```json
 {"client_id":"389629385836l7v9ufcd8rtm23tdn4q9qflioem9sd0k.apps.googleusercontent.com","project_id":"s agungmail1245","auth_uri":"https://accounts.google.com/o/oauth2/auth","token_uri":"https://accounts.googl e.com/o/oauth2/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs","client_ secret":"2OVuaboxpvKCySJ92J5giijg","redirect_uris":["urn:ietf:wg:oauth:2.0:oob","http://localhost"]}
 ```
 ## 5.2 Authentication Scenario:
