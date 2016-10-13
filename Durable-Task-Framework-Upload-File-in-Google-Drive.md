@@ -45,27 +45,27 @@ The TaskHubClient APIs are used to create new orchestration instances, query for
 Assume that user wants to build a code orchestration that will first request for an access token and using this access token user will be able to upload file in Google Drive. To implement this task by using Service Bus Durable Task Framework, the user has to write two Task Activities, firstly, user should get the access token for user authentication. Secondly, upload file task which will upload file to Google Drive by using that access token .Here, Task Orchestration is done that orchestrates between the Task activities. 
 In this orchestration process, the user is scheduling get access token task activity, and then waiting for the response and then scheduling the upload file task activity. The framework will ensure that the state of the execution is preserved durably. E.g., if the node hosting the task orchestration above crashed before scheduling the get access token task activity, on restart it will know to schedule this activity. If the node crashed after it had scheduled the activity but before the response came back, on restart it will be smart enough to know that the activity was already scheduled and it will directly start waiting for the response of the get access token task activity.
 By this process users can load these orchestration and activity classes in a worker and start processing requests to create new orchestration instances. Multiple instances of these workers can be running concurrently against the same task hub to provide load balancing as required. The framework guarantees that a particular orchestration instance code would only be executing on a single worker at one time.
-4.1 Writing Task Orchestrations
+## 4.1 Writing Task Orchestrations
 Task orchestrations basically invoke Task Activities and define how the control flows from one activity to another. The code that can be written within an orchestration is plain C# but with a few constraints. These constraints exist because of how the framework replays the orchestration code. This is described in a nutshell below.
 Every time new work needs to be processed by an orchestration (e.g. a Task Activity finished or a timer fired), the framework replays the user’s TaskOrchestration code from scratch. Whenever this user code attempts to schedule a TaskActivity, the framework intercepts this call and consults the ‘execution history’ of the orchestration. If it finds that the particular TaskActivity had already been executed and yielded some result, it would replay that Activity’s result immediately and the TaskOrchestration would continue. This would continue happening until the user code has executed to a point where either it is finished or it has scheduled a new Activity. If it is the latter case then the framework would actually schedule and execute the specified Activity. After this Activity is completed its result also becomes part of the execution history and the value would be used in subsequent replays.
 The Task Orchestration code is always executed in a single thread. This means that if the code was awaiting multiple tasks and one of them completed followed immediately by another one, the framework is guaranteed to run the continuations for both of these tasks serially. 
 
-4.2 Writing Task Activities
+## 4.2 Writing Task Activities
 Task Activities are the ‘leaf’ nodes of an orchestration. This is the code which actually performs a unit of operation within the orchestration. This is plain C# code with no constraints. Task Activity code is guaranteed to be called at least once. However in error cases it might be invoked multiple times so idempotence is desirable.
-4.3 Orchestration Instance Management
+## 4.3 Orchestration Instance Management
 The TaskHubClient API allows users to create new orchestration instances, query for the state of created orchestration instances and terminate these instances. The API for creating an orchestration instance will return the instance information. This information can be used in subsequent APIs to query for the state of the instance.  
 
-4.4 Error Handling & Compensation
+## 4.4 Error Handling & Compensation
 Any exception that is thrown in the TaskActivity code is marshalled back and thrown as a TaskFailedException in the TaskOrchestration code. Users can write the appropriate error handling and compensation code that suits their needs around this. Refer Failure scenario’s below for Error handling.
-4.5 Task Hub Management
+## 4.5 Task Hub Management
 The TaskHubWorker has APIs that can be used to perform CRUD operations on the TaskHub itself.
 
 
 
 # 5       Scenarios
-5.1   Upload File in Google Drive
+## 5.1   Upload File in Google Drive
 
-5.1.1  User Case 1
+### 5.1.1  User Case 1
 
 
 User Case 1	Create a API key
@@ -78,7 +78,7 @@ Description	At first, a user has to register his application for Google Drive AP
 
  
 
-5.1.2   User Case 2
+### 5.1.2   User Case 2
 
 User Case 2	Successfully Upload File
 Description	After the successful authentication of the user, the input File should be uploaded to Google Drive and the response can be viewed in the screen.
