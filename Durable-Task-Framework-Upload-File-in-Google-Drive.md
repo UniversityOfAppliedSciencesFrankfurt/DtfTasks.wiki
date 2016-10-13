@@ -68,10 +68,12 @@ The TaskHubWorker has APIs that can be used to perform CRUD operations on the Ta
 ### 5.1.1  User Case 1
 
 
-User Case 1	Create a API key
-Description	At first, a user has to register his application for Google Drive API in Google Developers Console and automatically turn on the API. After requesting for a new client ID, user will get API Secret, API Key and call back URL.  This credential will save to a json file which should be imported to the working directory. After running the program the user will get access token from this json file and ready for uploading files in Google Drive.
-
-
+User Case 1:	
+Create a API key
+Description:	
+At first, a user has to register his application for Google Drive API in Google Developers Console and automatically turn on the API. After requesting for a new client ID, user will get API Secret, API Key and call back URL.  This credential will save to a json file which should be imported to the working directory. After running the program the user will get access token from this json file and ready for uploading files in Google Drive.
+![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/2fc13281e26c9e824e9baad8a688d31707b3a0e6/DtfUploadFileInGoogleDrive/DTF/DocuPics/GoogleFileIn-2.png)
+![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/2fc13281e26c9e824e9baad8a688d31707b3a0e6/DtfUploadFileInGoogleDrive/DTF/DocuPics/GoogleFileIn-3.png)
 
  
 
@@ -80,9 +82,11 @@ Description	At first, a user has to register his application for Google Drive AP
 
 ### 5.1.2   User Case 2
 
-User Case 2	Successfully Upload File
-Description	After the successful authentication of the user, the input File should be uploaded to Google Drive and the response can be viewed in the screen.
- 
+User Case 2:
+Successfully Upload File
+Description:
+After the successful authentication of the user, the input File should be uploaded to Google Drive and the response can be viewed in the screen.
+ ![](https://raw.githubusercontent.com/UniversityOfAppliedSciencesFrankfurt/DtfTasks/2fc13281e26c9e824e9baad8a688d31707b3a0e6/DtfUploadFileInGoogleDrive/DTF/DocuPics/GoogleFileIn-4.png)
 
 
 # 6    Conclusion:
